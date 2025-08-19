@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sports RSS — Lector de Deportes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <h1>Sports RSS</h1>
+        <div class="controls">
+          <span id="status">Cargando…</span>
+          <label class="refresh">
+            Auto-actualizar
+            <select id="refreshInterval">
+              <option value="0">—</option>
+              <option value="180">3 min</option>
+              <option value="300" selected>5 min</option>
+              <option value="600">10 min</option>
+            </select>
+          </label>
+          <label class="refresh" title="Mostrar también las noticias marcadas como leídas">
+            Mostrar leídas
+            <input type="checkbox" id="toggleShowRead" />
+          </label>
+          <button id="reloadBtn" class="btn">Actualizar</button>
+          <button id="clearReadBtn" class="btn" title="Olvidar noticias marcadas como leídas">Borrar leídas</button>
+          <button id="discoverBtn" class="btn" title="Buscar nuevas fuentes de deportes">Descubrir fuentes</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="grid" class="grid" aria-live="polite"></section>
+    </main>
+
+    <template id="cardTemplate">
+      <article class="card">
+        <a class="image" target="_blank" rel="noopener" aria-label="Abrir noticia">
+          <div class="placeholder" aria-hidden="true">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <path d="M21 15l-5-5L5 21"></path>
+            </svg>
+          </div>
+          <img alt="" />
+        </a>
+        <div class="content">
+          <div class="meta">
+            <span class="source"></span>
+            <time class="time" datetime=""></time>
+          </div>
+          <h2 class="title"></h2>
+          <p class="summary"></p>
+          <a class="readmore" target="_blank" rel="noopener">Leer en el medio →</a>
+        </div>
+      </article>
+    </template>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+  </html>

@@ -1,0 +1,158 @@
+[
+  {
+    "name": "BBC Sport (UK)",
+    "country": "UK",
+    "language": "en",
+    "url": "https://feeds.bbci.co.uk/sport/rss.xml"
+  },
+  {
+    "name": "ESPN (Global)",
+    "country": "US",
+    "language": "en",
+    "url": "https://www.espn.com/espn/rss/news"
+  },
+  {
+    "name": "The Guardian Sport (UK)",
+    "country": "UK",
+    "language": "en",
+    "url": "https://www.theguardian.com/sport/rss"
+  },
+  {
+    "name": "The Guardian Sport (EN)",
+    "url": "https://www.theguardian.com/uk/sport/rss",
+    "category": "general",
+    "language": "en",
+    "country": "UK"
+  },
+  {
+    "name": "Autosport (EN)",
+    "url": "https://www.autosport.com/rss/all/news/",
+    "category": "motorsport",
+    "language": "en",
+    "country": "UK"
+  },
+  {
+    "name": "The Race (EN)",
+    "url": "https://www.the-race.com/rss/",
+    "category": "motorsport",
+    "language": "en"
+  },
+  {
+    "name": "Clarín Deportes (AR)",
+    "country": "AR",
+    "language": "es",
+    "url": "https://www.clarin.com/rss/deportes/"
+  },
+  {
+    "name": "El Universal Deportes (MX)",
+    "country": "MX",
+    "language": "es",
+    "url": "https://www.eluniversal.com.mx/rss/deportes.xml"
+  },
+  {
+    "name": "La Nación Deportes (AR)",
+    "country": "AR",
+    "language": "es",
+    "url": "https://www.lanacion.com.ar/rss/categoria/deportes.xml"
+  },
+  {
+    "name": "Marca (ES)",
+    "country": "ES",
+    "language": "es",
+    "url": "https://e00-marca.uecdn.es/rss/portada.xml"
+  },
+  {
+    "name": "Mundo Deportivo (ES)",
+    "country": "ES",
+    "language": "es",
+    "url": "https://www.mundodeportivo.com/rss/home/home.xml"
+  },
+  {
+    "name": "Mundo Deportivo Fútbol (ES)",
+    "url": "https://www.mundodeportivo.com/feed/rss/futbol",
+    "category": "football",
+    "language": "es",
+    "country": "ES"
+  },
+  {
+    "name": "20minutos Deportes (ES)",
+    "url": "https://www.20minutos.es/rss/",
+    "category": "general",
+    "language": "es",
+    "country": "ES"
+  },
+  {
+    "name": "ABC Deportes (ES)",
+    "url": "https://www.abc.es/rss/2.0/deportes/",
+    "category": "general",
+    "language": "es",
+    "country": "ES"
+  },
+  {
+    "name": "Depor (PE)",
+    "url": "https://depor.com/arc/outboundfeeds/rss/?outputType=xml",
+    "category": "general",
+    "language": "es",
+    "country": "PE"
+  },
+  {
+    "name": "El Comercio Deportes (PE)",
+    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/category/deporte-total/?outputType=xml&ref=nota-deporte-total%2Ffutbol-mundial%2Flionel-messi-estrena-tatuaje-despierta-curiosidad-331495&ft=menu",
+    "category": "general",
+    "language": "es",
+    "country": "PE"
+  },
+  {
+    "name": "El Desmarque (ES)",
+    "url": "https://www.eldesmarque.com/feed/",
+    "category": "general",
+    "language": "es",
+    "country": "ES"
+  },
+  {
+    "name": "Récord (MX)",
+    "url": "https://www.record.com.mx/rss.xml",
+    "category": "general",
+    "language": "es",
+    "country": "MX"
+  },
+  {
+    "name": "Motorpasión Moto (ES)",
+    "url": "https://www.motorpasionmoto.com/feedburner.xml",
+    "category": "motorsport",
+    "language": "es"
+  },
+  {
+    "name": "Motorsport.com (ES)",
+    "url": "https://es.motorsport.com/rss/all/news/",
+    "category": "motorsport",
+    "language": "es"
+  },
+  {
+    "name": "SoyMotor (ES)",
+    "url": "https://soymotor.com/rss.xml",
+    "category": "motorsport",
+    "language": "es"
+  },
+  {
+    "name": "Gigantes (ES)",
+    "url": "https://www.gigantes.com/feed/",
+    "category": "nba",
+    "language": "es",
+    "country": "ES"
+  },
+  {
+    "name": "SoloBasket (ES)",
+    "url": "https://www.solobasket.com/feed",
+    "category": "nba",
+    "language": "es",
+    "country": "ES"
+  },
+  {
+    "name": "nbamaniacs (ES)",
+    "url": "https://www.nbamaniacs.com/feed/",
+    "category": "nba",
+    "language": "es",
+    "country": "ES"
+  }
+]

@@ -1,0 +1,6 @@
+INFO:     Started server process [32008]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+ERROR:    [Errno 13] error while attempting to bind on address ('127.0.0.1', 8000): [winerror 10013] intento de acceso a un socket no permitido por sus permisos de acceso
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
